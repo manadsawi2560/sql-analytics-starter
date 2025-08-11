@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-analytics-starter"
+version = "0.1.0"
+description = "SQL analytics starter (DuckDB + jupysql) with clean src/ layout, tests, and CI."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "duckdb>=1.0.0",
+  "jupysql",
+  "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
